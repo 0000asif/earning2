@@ -1,0 +1,40 @@
+*   Trying 104.21.64.1:443...
+* Connected to portal.steadfast.com.bd (104.21.64.1) port 443
+* ALPN: curl offers http/1.1
+*  CAfile: C:\xampp\apache\bin\curl-ca-bundle.crt
+*  CApath: none
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384
+* ALPN: server accepted http/1.1
+* Server certificate:
+*  subject: CN=steadfast.com.bd
+*  start date: Jul  6 07:45:21 2025 GMT
+*  expire date: Oct  4 08:41:12 2025 GMT
+*  subjectAltName: host "portal.steadfast.com.bd" matched cert's "*.steadfast.com.bd"
+*  issuer: C=US; O=Google Trust Services; CN=WE1
+*  SSL certificate verify ok.
+* using HTTP/1.1
+> POST /api/v1/create_order HTTP/1.1
+Host: portal.steadfast.com.bd
+User-Agent: GuzzleHttp/7
+Api-Key: d2lzycqww35hk4yeppsmprwznzn05min
+Secret-Key: y9m4zsem8cuhtmddk44ggzbq
+Content-Type: application/json
+Accept: application/json
+Content-Length: 193
+
+* old SSL session ID is stale, removing
+< HTTP/1.1 500 Internal Server Error
+< Date: Sat, 02 Aug 2025 05:37:02 GMT
+< Content-Type: application/json
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Server: cloudflare
+< Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+< Cache-Control: no-cache, private
+< Access-Control-Allow-Origin: *
+< Cf-Cache-Status: DYNAMIC
+< Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=UU8jyL6U9wsviO4zeste7YFp1jKboAv71wvNjZctBeGs3Srts9u7K%2FVUJiXaYobLsqrGRlPQHRvIAVhDPY5Ky%2BoSQDoYhsosicjZuIinq0gqCqNhHY5L"}]}
+< CF-RAY: 968b3895ae6171f4-DAC
+< alt-svc: h3=":443"; ma=86400
+< 
+* Connection #0 to host portal.steadfast.com.bd left intact
